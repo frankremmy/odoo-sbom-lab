@@ -1,0 +1,13 @@
+{
+  "builder": "https://github.com/docker-library",
+  "started": "2026-09-09T01:39:46.742298357Z",
+  "finished": "2026-09-09T01:43:29.586677003Z",
+  "reproducible": false,
+  "materials": [
+    "pkg:docker/docker/scout-sbom-indexer@1?digest=sha256:13c89fb6085aceb41f9556825c59d957917a3be670e3493598bd1f7f2a49f2fe",
+    "pkg:docker/oisupport/staging-arm64v8@d9099821979680d885df86c71840f4a0c81042a0c9576340511ee6124dd90f63?digest=sha256:1cc7bb38a74c0e126716646e47c0b3c5c139547d386d5ff7a64cf3ea316ca523&platform=linux%2Farm64%2Fv8",
+    "pkg:docker/tianon/buildkit@0.16?digest=sha256:09d73871618238999237c3d929dc62265d0a0ab03dac79e4bde8ce88e9d5efd2&platform=linux%2Farm64%2Fv8",
+    "pkg:docker/tianon/buildkit@0.16?digest=sha256:09d73871618238999237c3d929dc62265d0a0ab03dac79e4bde8ce88e9d5efd2",
+    "https://github.com/odoo/docker.git#d9c2d8d50aa8eca1aadc186241bee3eac0e2d79e"
+  ]
+}

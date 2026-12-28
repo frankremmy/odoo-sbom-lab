@@ -1,0 +1,6 @@
+On disk in the image:              641
+Found in the SBOM's file paths:    641
+Running:                           61
+Running and named as a component:  0
+On disk but not running:           580
+Running but not on disk:           0

@@ -1,0 +1,9 @@
+calendar
+calendar_sms
+contacts
+crm
+crm_iap_enrich
+crm_iap_mine
+crm_sms
+iap_crm
+sale_crm
